@@ -2,7 +2,7 @@
 
 内置 32 个 Mod，选好就开玩！游戏和月光工坊都在一个安装包里。
 
-**[查看已发布的安装包](https://github.com/JunnyHUI/Moonlight-Assistant/releases)**
+**[下载安卓版 0.04（APK，312.2 MB）](https://github.com/JunnyHUI/Moonlight-Assistant/releases/download/android-0.04/Moonlight-Assistant-Android-0.04.apk)** · [查看发布说明和文件校验值](https://github.com/JunnyHUI/Moonlight-Assistant/releases/tag/android-0.04)
 
 ## 第一次玩
 
